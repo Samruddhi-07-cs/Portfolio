@@ -1,12 +1,14 @@
+const menuButton = document.getElementById('menu-btn');
+const navigation = document.getElementById('navbar');
 
-const typed = new Typed('#multiple-text', {
-  strings: [
-    '<i>Aspiring Web Developer</i>.',
-    '&amp; Computer Engineering Student.'
-  ],
-  typeSpeed: 50,
-  backSpeed: 50,
-  backDelay: 1200,
-  loop: true,
-  contentType: 'html'
+menuButton.addEventListener('click', () => {
+  const isOpen = navigation.classList.toggle('active');
+  menuButton.setAttribute('aria-expanded', isOpen);
+});
+
+navigation.querySelectorAll('a').forEach((link) => {
+  link.addEventListener('click', () => {
+    navigation.classList.remove('active');
+    menuButton.setAttribute('aria-expanded', 'false');
+  });
 });
