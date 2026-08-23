@@ -351,6 +351,74 @@ span{
   font-style: italic;
   margin-top: 20px;
 }
+
+/* Projects Section */
+.projects {
+  padding: 8rem 9% 2rem;
+  background: var(--bg-color);
+}
+
+.projects .heading {
+  margin-bottom: 4.5rem;
+}
+
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 3rem;
+  max-width: 90rem;
+  margin: 0 auto;
+}
+
+.project-card {
+  border: .2rem solid var(--main-color);
+  border-radius: 2rem;
+  padding: 3.5rem 3rem;
+  text-align: center;
+  background: var(--snd-bg-color);
+  transition: .5s ease;
+}
+
+.project-card:hover {
+  transform: translateY(-1rem);
+  box-shadow: 0 0 2rem var(--main-color);
+}
+
+.project-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 6rem;
+  height: 6rem;
+  border-radius: 50%;
+  background: var(--main-color);
+  color: var(--bg-color);
+  font-size: 2.8rem;
+  margin-bottom: 1.8rem;
+}
+
+.project-card h3 {
+  font-size: 2.8rem;
+  color: var(--main-color);
+  margin-bottom: 1.2rem;
+}
+
+.project-card p {
+  font-size: 1.6rem;
+  line-height: 1.6;
+  min-height: 5.2rem;
+  margin-bottom: 2.5rem;
+}
+
+.project-card .btn i {
+  margin-left: .6rem;
+}
+
+@media (max-width: 768px) {
+  .projects-grid {
+    grid-template-columns: 1fr;
+  }
+}
   
 @media (max-width: 768px) {
   .section‐heading {
